@@ -1,0 +1,9 @@
+{
+  "name": "Gemini 3 中文镜像站",
+  "description": "基于 Gemini 3 Pro/Flash 的全能镜像站，支持文档分析、代码编写、音视频理解及图像生成。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
